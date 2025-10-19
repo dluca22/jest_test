@@ -1,0 +1,21 @@
+{
+  "name": "jest_test",
+  "version": "0.2.1",
+  "description": "test",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "author": "me",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+  },
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^24.7.0",
+    "jest": "^30.2.0",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.9.3"
+  }
+}
